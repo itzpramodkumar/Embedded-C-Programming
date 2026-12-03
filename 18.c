@@ -7,6 +7,11 @@ int main(void){
 
     printf("Forword direction: %d\n", motor_direction2);
 
+    printf("size of :%zu\n",sizeof(motor_direction));
+
+    printf("size of :%zu\n",sizeof(motor_direction2));
+
+
     return 0;
 
 

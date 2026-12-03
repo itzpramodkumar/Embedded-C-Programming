@@ -1,0 +1,11 @@
+#include<stdio.h>
+int main(void){
+    unsigned int value =0;
+
+    value=value-1;
+
+    printf("Result:%u\n",value);
+
+    return 0;
+
+}
